@@ -113,7 +113,7 @@ Full Stack .NET developer with **12+ years of experience** designing, building, 
 * **Mobile Applications Management**: Responsible for development of mobile applications (bilingual and multilingual), app management, analytics monitoring in Firebase Developer Console, issue resolution in Google Play Console, user feedback handling, and uploading new apps or updates (as guided by PI, CCPI, and Co-PIs).
 * **AMS-IVRI Implementation**: Handled implementation and commissioning of the Academic Management System in the institute, report creation, and modification of functionalities at each user level. Various modules and functionalities were added, developed, integrated, tested, and commissioned into production within stipulated timelines.
 * **Product Scope and Deployment**: AMS is an ICAR-IASRI product approved by DG, ICAR, and is running across 55 universities/institutes in the ICAR domain.
-* **Technical Support and Training**: Provided technical support (offline and online) during training programs at multiple institutes/universities, including PGS IARI, IVRI Bareilly, NDRI Karnal, CAU Imphal, BAU Sabour, BAU Ranchi, UHS Dharwad, [UHS Bagalkot](uhs_ams_certificate.pdf), UAS Bengaluru, [GB Pant Nagar](appreciation_letter_gb_pant_uk.pdf), CSHPK Palampur, AMS Raichur, AMS Afghanistan, etc.
+* **Technical Support and Training**: Provided technical support (offline and online) during training programs at multiple institutes/universities, including PGS IARI, [IVRI Bareilly](ams_ivri_certificate.pdf), NDRI Karnal, CAU Imphal, BAU Sabour, BAU Ranchi, UHS Dharwad, [UHS Bagalkot](uhs_ams_certificate.pdf), UAS Bengaluru, [GB Pant Nagar](appreciation_letter_gb_pant_uk.pdf), CSHPK Palampur, AMS Raichur, AMS Afghanistan, etc.
 * **Leadership and Team**:
   * **AMS PI**: Dr. Sudeep Marwaha
   * **Co-PIs**: Dr. Alka Arora, Dr. Soumen Pal, Dr. Mukesh Kumar
@@ -284,8 +284,8 @@ Different Garbage Collection Algorithm Based On Programming Languages Drawback /
 Algorithms](abstract_cu_kolkata.pdf)", 3 – 7 Jan. 2013, Calcutta University, Kolkata.
 *  [Paper presentation](paper_presentation_kiit_bhubhneshwar.pdf) in 99th Indian Science Congress (ISC), 2012, "[Impact of Routing
 Misbehavior on QoS in MANets](abstract_kiit_bhubhneshwar.pdf)", 3 – 7 Jan. 2012, KIIT University, Bhubaneswar.
-*  Attended the symposium, IFS, from 1 – 4 Mar. 2012, on the topic namely, "Sensor
-    Technologies and Systems", in Indian Institute of Technology (IIT), Delhi.
+*  Attended the symposium, IFS, from 1 – 4 Mar. 2012, on the topic namely, "[Sensor
+    Technologies and Systems](ifs_iit_delhi_symposium.pdf)", in Indian Institute of Technology (IIT), Delhi.
 *  Attended the national conference on "Business Intelligence and Date Warehousing",
    Saturday, 17 Mar 2012, organized by University School of Management Studies, GGSIPU,
    Delhi, jointly with IETE, Delhi; CSI, Delhi and Technical partners; IEEE Computer Society,
